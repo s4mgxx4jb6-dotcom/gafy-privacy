@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  
+
   body {
     font-family: 'Sora', sans-serif;
     background: #F8FAFC;
@@ -122,76 +122,86 @@
       <span class="logo-text">Gafy</span>
     </div>
     <h1>Política de Privacidad</h1>
-    <p class="updated">Última actualización: mayo 2026</p>
+    <p class="updated">Última actualización: julio 2026</p>
   </div>
 
   <div class="highlight">
-    Gafy respeta tu privacidad. Todos tus datos financieros se almacenan exclusivamente en tu dispositivo. No recopilamos, transmitimos ni compartimos tu información personal con terceros.
+    Gafy respeta tu privacidad. Guardamos tus datos de forma segura y los sincronizamos en la nube para que puedas acceder a ellos desde todos tus dispositivos y recuperarlos si reinstalas la app. No vendemos tu información ni la usamos para publicidad.
   </div>
 
   <h2>1. Información general</h2>
-  <p>Gafy App ("Gafy", "nosotros") es una aplicación de finanzas personales diseñada para ayudarte a registrar tus ingresos, gastos y gestionar tu dinero. Esta política describe cómo manejamos la información dentro de la aplicación.</p>
+  <p>Gafy App ("Gafy", "nosotros") es una aplicación de finanzas personales que te ayuda a registrar tus ingresos, gastos y gestionar tu dinero. Esta política describe qué datos recopilamos, cómo los usamos, con qué proveedores los procesamos y qué derechos tienes sobre ellos.</p>
 
   <h2>2. Datos que recopilamos</h2>
-  <p>Gafy recopila únicamente la información que tú proporcionas voluntariamente dentro de la app:</p>
+  <p>Recopilamos los siguientes datos, que se transmiten fuera de tu dispositivo hacia nuestros proveedores de servicio para hacer funcionar la app:</p>
   <ul>
-    <li><strong>Nombre:</strong> el nombre que ingresas durante la configuración inicial, usado únicamente para personalizar tu experiencia dentro de la app.</li>
-    <li><strong>Datos financieros:</strong> transacciones, cuentas, categorías, presupuestos y metas que tú registras manualmente.</li>
-    <li><strong>PIN de seguridad:</strong> almacenado de forma encriptada (hash SHA-256) exclusivamente en tu dispositivo.</li>
+    <li><strong>Datos de cuenta:</strong> tu nombre, correo electrónico e identificador de usuario, obtenidos cuando inicias sesión con <strong>Google</strong> o <strong>Apple</strong>. Sirven para crear y gestionar tu cuenta.</li>
+    <li><strong>Datos financieros que tú ingresas:</strong> transacciones, cuentas, categorías, presupuestos y metas que registras manualmente. Son información sobre tus finanzas personales; no son datos bancarios reales.</li>
+    <li><strong>Datos de diagnóstico:</strong> reportes de fallos e información técnica del funcionamiento de la app, e identificadores del dispositivo asociados, para detectar y corregir errores.</li>
+    <li><strong>Información de tu suscripción:</strong> el estado de tu suscripción a Gafy Plus (activa, en prueba, cancelada), gestionada a través de las tiendas de aplicaciones y nuestro proveedor de pagos.</li>
+    <li><strong>PIN de seguridad:</strong> si lo activas, se almacena de forma encriptada (hash SHA-256 con salt único) únicamente en tu dispositivo; nunca se transmite.</li>
   </ul>
 
-  <h2>3. Almacenamiento de datos</h2>
-  <div class="highlight">
-    Todos tus datos se almacenan localmente en tu dispositivo. Gafy no utiliza servidores externos, bases de datos en la nube ni servicios de terceros para almacenar tu información.
-  </div>
-  <p>Esto significa que:</p>
+  <h2>3. Cómo almacenamos y procesamos tus datos</h2>
+  <p>Tus datos financieros y de cuenta se guardan de dos formas complementarias:</p>
   <ul>
-    <li>Tus datos financieros nunca salen de tu dispositivo.</li>
-    <li>Gafy no tiene acceso a tu información desde ningún servidor.</li>
-    <li>Si desinstalas la app, los datos almacenados en ella se eliminarán permanentemente.</li>
-    <li>Puedes exportar tus datos en formato CSV en cualquier momento desde la sección de Ajustes.</li>
+    <li><strong>En la nube:</strong> mediante <strong>Google Firebase (Cloud Firestore)</strong>, para que puedas sincronizar y recuperar tu información entre dispositivos.</li>
+    <li><strong>En tu dispositivo:</strong> una copia local encriptada, para que la app funcione de forma fluida y sin conexión.</li>
+  </ul>
+  <p>Toda la comunicación entre la app y nuestros servidores viaja <strong>encriptada en tránsito</strong> (HTTPS/TLS).</p>
+
+  <h2>4. Proveedores de servicio (terceros)</h2>
+  <p>Para operar la app usamos los siguientes proveedores, que procesan datos <strong>en nuestro nombre</strong> y bajo sus propias políticas de privacidad. No vendemos ni cedemos tus datos a terceros con fines comerciales:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> — autenticación de la cuenta (Firebase Authentication), almacenamiento en la nube (Cloud Firestore) y reportes de fallos (Crashlytics).</li>
+    <li><strong>RevenueCat</strong> — gestión y validación de tu suscripción a Gafy Plus.</li>
+    <li><strong>Google Sign-In / Apple Sign-In</strong> — para permitirte iniciar sesión con tu cuenta de Google o de Apple.</li>
   </ul>
 
-  <h2>4. Datos que NO recopilamos</h2>
+  <h2>5. Datos que NO recopilamos</h2>
   <p>Gafy NO recopila ni accede a:</p>
   <ul>
-    <li>Información bancaria real (números de cuenta, tarjetas, contraseñas bancarias)</li>
-    <li>Ubicación geográfica</li>
-    <li>Contactos, fotos o archivos de tu dispositivo</li>
-    <li>Datos de uso o analíticas</li>
-    <li>Identificadores publicitarios</li>
-    <li>Datos biométricos (Face ID / Touch ID se procesan exclusivamente por el sistema operativo de tu dispositivo; Gafy nunca accede a tus datos biométricos)</li>
+    <li>Información bancaria real (números de cuenta, tarjetas, contraseñas bancarias). Nunca nos conectamos a tus bancos.</li>
+    <li>Ubicación geográfica.</li>
+    <li>Contactos, fotos o archivos de tu dispositivo.</li>
+    <li>Identificadores publicitarios ni datos con fines de publicidad.</li>
+    <li>Datos biométricos: Face ID / Touch ID / huella se procesan exclusivamente por el sistema operativo de tu dispositivo; Gafy nunca accede a ellos.</li>
   </ul>
-
-  <h2>5. Compartir información</h2>
-  <p>Gafy no comparte, vende, alquila ni distribuye tu información personal a ningún tercero, bajo ninguna circunstancia.</p>
 
   <h2>6. Seguridad</h2>
-  <p>Gafy implementa las siguientes medidas de seguridad:</p>
   <ul>
+    <li>Comunicación encriptada en tránsito (HTTPS/TLS) entre la app y la nube.</li>
+    <li>Copia local de tus datos guardada de forma encriptada en el dispositivo.</li>
     <li>PIN de acceso encriptado con hash SHA-256 y salt único.</li>
-    <li>Soporte para autenticación biométrica (Face ID / Touch ID) gestionada por el sistema operativo.</li>
-    <li>Todos los datos permanecen en el almacenamiento local seguro del dispositivo.</li>
+    <li>Autenticación biométrica opcional (Face ID / Touch ID / huella) gestionada por el sistema operativo.</li>
   </ul>
 
-  <h2>7. Derechos del usuario</h2>
-  <p>De acuerdo con la Ley 1581 de 2012 de Colombia y la normativa aplicable, como usuario tienes derecho a:</p>
+  <h2>7. Tus derechos</h2>
+  <p>De acuerdo con la Ley 1581 de 2012 de Colombia y la normativa aplicable, tienes derecho a:</p>
   <ul>
-    <li><strong>Acceder</strong> a tus datos personales en cualquier momento dentro de la app.</li>
+    <li><strong>Acceder</strong> a tus datos en cualquier momento dentro de la app.</li>
     <li><strong>Actualizar y rectificar</strong> tus datos directamente desde la app.</li>
-    <li><strong>Eliminar</strong> tus datos desinstalando la aplicación o usando la opción "Cerrar sesión" que reinicia todos los datos.</li>
     <li><strong>Exportar</strong> tus datos en formato CSV desde Ajustes.</li>
+    <li><strong>Eliminar</strong> tu cuenta y todos tus datos asociados (ver la siguiente sección).</li>
   </ul>
 
-  <h2>8. Menores de edad</h2>
-  <p>Gafy puede ser utilizada por personas mayores de 15 años. Los menores de 18 años deben contar con la autorización de sus padres o tutores legales para utilizar la aplicación. No recopilamos deliberadamente datos de menores de 15 años.</p>
+  <h2>8. Eliminación de datos</h2>
+  <p>Puedes eliminar tu cuenta y todos los datos asociados en cualquier momento:</p>
+  <ul>
+    <li><strong>Desde la app:</strong> ve a <strong>Más → Eliminar cuenta</strong>. Esto borra de forma permanente tu cuenta y tus datos, tanto en la nube como en el dispositivo.</li>
+    <li><strong>Por correo:</strong> si no puedes acceder a la app, escríbenos a <a href="mailto:gafy.app@gmail.com">gafy.app@gmail.com</a> para solicitar la eliminación.</li>
+  </ul>
+  <p>Más detalles en nuestra página de <a href="delete-account.html">eliminación de cuenta</a>.</p>
 
-  <h2>9. Cambios en esta política</h2>
-  <p>Nos reservamos el derecho de actualizar esta política de privacidad. Cualquier cambio será reflejado en esta página con la fecha de última actualización. Te recomendamos revisar esta política periódicamente.</p>
+  <h2>9. Menores de edad</h2>
+  <p>Gafy está dirigida a personas mayores de edad. Los menores de 18 años deben contar con la autorización de sus padres o tutores legales para utilizar la aplicación. No recopilamos deliberadamente datos de menores de edad.</p>
 
-  <h2>10. Contacto</h2>
-  <p>Si tienes preguntas o inquietudes sobre esta política de privacidad, puedes contactarnos a través de:</p>
-  <p><strong>Email:</strong> <a href="mailto:soporte@gafy.app">soporte@gafy.app</a></p>
+  <h2>10. Cambios en esta política</h2>
+  <p>Nos reservamos el derecho de actualizar esta política. Cualquier cambio se reflejará en esta página con la fecha de última actualización. Te recomendamos revisarla periódicamente.</p>
+
+  <h2>11. Contacto</h2>
+  <p>Si tienes preguntas sobre esta política, escríbenos a:</p>
+  <p><strong>Email:</strong> <a href="mailto:gafy.app@gmail.com">gafy.app@gmail.com</a></p>
 
   <div class="footer">
     <p>© 2026 Gafy App. Todos los derechos reservados.</p>
